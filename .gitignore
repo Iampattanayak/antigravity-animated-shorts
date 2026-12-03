@@ -1,0 +1,71 @@
+# ==============================================================================
+# Private Reference Study Material (Non-Redistributable)
+# ==============================================================================
+_upstream_claude_animated_shorts/
+references/frames/
+references/sheets/
+**/references/frames/
+**/references/sheets/
+
+# ==============================================================================
+# Node.js / TypeScript / Remotion
+# ==============================================================================
+node_modules/
+**/node_modules/
+.remotion/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# ==============================================================================
+# Remotion Temp Bundles, Generated Projects & Heavy Media Outputs
+# ==============================================================================
+remotion-tmp/
+remotion-webpack-bundle-*/
+puppeteer_dev_chrome_profile-*/
+backup/
+out/
+projects/*/out/
+projects/*/backup/
+projects/*/final/*.mp4
+projects/*/audio/_cache/
+projects/*/audio/*.wav
+projects/*/voice/*.wav
+*.mp4
+*.mov
+*.webm
+*.wav
+*.npz
+
+# ==============================================================================
+# Python
+# ==============================================================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ==============================================================================
+# OS, Editors & Environment Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
